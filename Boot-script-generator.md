@@ -1,5 +1,5 @@
 #TLDR
-1. `slc loopback:boot-script [hello]
+1. `slc loopback:boot-script [hello]`
 2. Choose `async` or `sync`
 3. Your file will be generated as `/server/boot/hello.js`
 
