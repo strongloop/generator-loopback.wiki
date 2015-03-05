@@ -43,4 +43,7 @@ Run:
 slc loopback:boot-script [your-script-name]
 ```
 
-If you do not provide a script name, you will be prompted to provide one. Next, you will be prompted to choose `async` or `sync` for the type of boot script to generate. Finally, a script will be generated in `/server/boot` as `your-script-name.js` (ie. a boot script named `hello` will be generated as `/server/boot/hello.js`.
+>If you do not provide a script name, you will be prompted to provide one.
+
+- You will prompted to to choose `async` or `sync` for the type of boot script to generate
+- A script will be generated in `/server/boot` as `your-script-name.js` (ie. a boot script named `hello` will be generated as `/server/boot/hello.js`.
