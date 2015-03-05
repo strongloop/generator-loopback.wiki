@@ -1,1 +1,1 @@
-Welcome to the generator-loopback wiki!
+- [[Boot script generator]]
