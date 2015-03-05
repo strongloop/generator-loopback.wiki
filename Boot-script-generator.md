@@ -37,6 +37,8 @@ To prevent users from having to write boilerplate code each time they want a boo
 
 #How
 
+Run:
+
 ```
 slc loopback:boot-script [your-script-name]
 ```
