@@ -1,5 +1,5 @@
 #What
-Generates creates an asynchronous or synchronous boot script skeleton file in `/server/boot`.
+Creates an asynchronous or synchronous boot script skeleton file in `/server/boot`.
 
 #Why
 To prevent users from having to write boilerplate code each time they want to use a boot script.
