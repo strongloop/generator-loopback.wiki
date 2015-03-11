@@ -12,8 +12,7 @@ Runs asynchronously, file contents look like:
 
 ```
 module.exports = function(app, cb) {
-  
-  cb();
+  process.nextTick(cb);
 };
 
 ```
@@ -26,7 +25,6 @@ Runs synchronously, file contents look like:
 
 ```
 module.exports = function(app) {
-  
 };
 ```
 
