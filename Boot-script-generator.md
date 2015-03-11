@@ -4,7 +4,7 @@
 3. Your file will be generated as `/server/boot/hello.js`
 
 #What
-The generator creates an asynchronous or synchronous boot script skeleton file in `/server/boot`.
+This generator creates an asynchronous or synchronous boot script in `/server/boot`.
 
 ##Async boot script
 
