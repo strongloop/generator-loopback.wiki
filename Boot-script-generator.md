@@ -28,7 +28,7 @@ module.exports = function(app) {
 };
 ```
 
->Notice there is no callback (ie. `cb`)
+>Notice there is no callback
 
 #Why
 To prevent users from having to write boilerplate code each time they want a boot script.
